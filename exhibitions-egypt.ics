@@ -214,6 +214,18 @@ DESCRIPTION:دليل المعارض: https://newsouladv.com/exhibitions-
 URL:https://newsouladv.com/afroplast-egypt.html
 END:VEVENT
 BEGIN:VEVENT
+UID:newsouladv-exh-20270110-coatings@newsouladv.com
+DTSTAMP:20260911T141404Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:Egypt Coatings Show
+LOCATION:مركز مصر للمعارض الدولية
+DESCRIPTION:دليل المعارض: https://newsouladv.com/exhibitions-
+ guide-egypt.html — صفحة المعرض: https://newsouladv.com/egyp
+ t-coatings-show.html
+URL:https://newsouladv.com/egypt-coatings-show.html
+END:VEVENT
+BEGIN:VEVENT
 UID:newsouladv-exh-20270113-denimsandjeans@newsouladv.com
 DTSTAMP:20260911T141404Z
 DTSTART;VALUE=DATE:20270113

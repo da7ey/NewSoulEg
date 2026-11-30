@@ -391,6 +391,23 @@
     "ics_location": "مركز مصر للمعارض الدولية"
   },
   {
+    "page": "egypt-coatings-show.html",
+    "name": "Egypt Coatings Show",
+    "category": "industry",
+    "status": "confirmed",
+    "start": "2027-01-10",
+    "end": "2027-01-12",
+    "cal_title": "Egypt Coatings Show 2027",
+    "date_text": "10-12 يناير 2027",
+    "venue": "مركز مصر للمعارض الدولية",
+    "blurb": "معرض متخصص في الطلاءات والدهانات وموادها ومعداتها",
+    "gcal_title": "Egypt Coatings Show 2027",
+    "gcal_venue": "مركز مصر للمعارض الدولية، القاهرة",
+    "ics_uid": "newsouladv-exh-20270110-coatings",
+    "ics_summary": "Egypt Coatings Show",
+    "ics_location": "مركز مصر للمعارض الدولية"
+  },
+  {
     "page": "egypt-boat-show.html",
     "name": "Egypt International Boat Show",
     "category": "automotive",

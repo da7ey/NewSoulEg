@@ -1,4 +1,6 @@
 exclude:
-  - data
-  - tools
+  - data/
+  - tools/
   - README.md
+include:
+  - tools.html

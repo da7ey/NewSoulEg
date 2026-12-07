@@ -877,7 +877,18 @@
     "page": "cafex-egypt.html",
     "name": "CAFEX",
     "category": "food",
-    "status": "tbd"
+    "status": "confirmed",
+    "start": "2027-04-26",
+    "end": "2027-04-28",
+    "cal_title": "CAFEX 2027",
+    "date_text": "26-28 أبريل 2027",
+    "venue": "مركز مصر للمعارض الدولية",
+    "blurb": "معرض الكافيهات والمطاعم والمخابز في مصر",
+    "gcal_title": "CAFEX 2027",
+    "gcal_venue": "مركز مصر للمعارض الدولية، القاهرة",
+    "ics_uid": "newsouladv-exh-20270426-cafex",
+    "ics_summary": "CAFEX 2027",
+    "ics_location": "مركز مصر للمعارض الدولية"
   },
   {
     "page": "cnr-egtm-egypt.html",
@@ -949,7 +960,18 @@
     "page": "egypt-projects-exhibition.html",
     "name": "Egypt Projects",
     "category": "construction",
-    "status": "tbd"
+    "status": "confirmed",
+    "start": "2027-09-18",
+    "end": "2027-09-20",
+    "cal_title": "Egypt Projects 2027",
+    "date_text": "18-20 سبتمبر 2027",
+    "venue": "مركز مصر للمعارض الدولية",
+    "blurb": "معرض البناء ومواد البناء في مصر",
+    "gcal_title": "Egypt Projects 2027",
+    "gcal_venue": "مركز مصر للمعارض الدولية، القاهرة",
+    "ics_uid": "newsouladv-exh-20270918-projects",
+    "ics_summary": "Egypt Projects 2027",
+    "ics_location": "مركز مصر للمعارض الدولية"
   },
   {
     "page": "egypt-stitch-tex.html",
@@ -1109,5 +1131,39 @@
     "name": "معرض ذوي الإعاقة العربي الأفريقي",
     "category": "other",
     "status": "tbd"
+  },
+  {
+    "page": "propak-mena-egypt.html",
+    "name": "ProPak MENA",
+    "category": "food",
+    "status": "confirmed",
+    "start": "2027-06-01",
+    "end": "2027-06-03",
+    "cal_title": "ProPak MENA 2027",
+    "date_text": "1-3 يونيو 2027",
+    "venue": "مركز مصر للمعارض الدولية",
+    "blurb": "معرض تصنيع وتغليف الأغذية والمشروبات",
+    "gcal_title": "ProPak MENA 2027",
+    "gcal_venue": "مركز مصر للمعارض الدولية، القاهرة",
+    "ics_uid": "newsouladv-exh-20270601-propak",
+    "ics_summary": "ProPak MENA 2027",
+    "ics_location": "مركز مصر للمعارض الدولية"
+  },
+  {
+    "page": "ai-everything-mea-egypt.html",
+    "name": "AI Everything MEA Egypt",
+    "category": "tech",
+    "status": "confirmed",
+    "start": "2027-06-01",
+    "end": "2027-06-02",
+    "cal_title": "AI Everything MEA Egypt 2027",
+    "date_text": "1-2 يونيو 2027",
+    "venue": "مركز مصر للمعارض الدولية",
+    "blurb": "قمة ومعرض الذكاء الاصطناعي في القاهرة",
+    "gcal_title": "AI Everything MEA Egypt 2027",
+    "gcal_venue": "مركز مصر للمعارض الدولية، القاهرة",
+    "ics_uid": "newsouladv-exh-20270601-aieverything",
+    "ics_summary": "AI Everything MEA Egypt 2027",
+    "ics_location": "مركز مصر للمعارض الدولية"
   }
 ]

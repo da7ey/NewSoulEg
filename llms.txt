@@ -70,7 +70,7 @@ Last updated: 2026-10-11
 - [أجندة المعارض الزمنية](https://newsouladv.com/exhibitions-calendar.html): مرتبة شهريًا، مع إمكانية الاشتراك في تقويم شخصي (ICS)
 - [مركز مصر للمعارض الدولية (EIEC)](https://newsouladv.com/egypt-international-exhibition-center.html): دليل شامل عن المكان الرئيسي لأغلب المعارض في مصر
 
-### القائمة الكاملة (99 معرض ومؤتمر، مرتبة زمنيًا)
+### القائمة الكاملة (101 معرض ومؤتمر، مرتبة زمنيًا)
 
 - [Cairo WoodShow](https://newsouladv.com/cairo-woodshow-egypt.html): 26 نوفمبر 2026
 - [الأثاث الدولي في مصر (IFAC Cairo)](https://newsouladv.com/egypt-furniture-show.html): 26 نوفمبر 2026
@@ -101,10 +101,13 @@ Last updated: 2026-10-11
 - [Watrex Expo](https://newsouladv.com/watrex-expo-egypt.html): 18 أبريل 2027
 - [PETZOO Africa](https://newsouladv.com/petzoo-africa-egypt.html): 21 أبريل 2027
 - [Egy Beauty Africa](https://newsouladv.com/egy-beauty-africa.html): 24 أبريل 2027
+- [CAFEX](https://newsouladv.com/cafex-egypt.html): 26 أبريل 2027
 - [Glass & Aluminium Expo](https://newsouladv.com/glass-aluminium-expo-egypt.html): 6 مايو 2027
 - [WinDoorEx](https://newsouladv.com/windoorex-egypt.html): 6 مايو 2027
 - [HVAC-R Egypt Expo](https://newsouladv.com/hvac-r-egypt-expo.html): 24 مايو 2027
+- [AI Everything MEA Egypt](https://newsouladv.com/ai-everything-mea-egypt.html): 1 يونيو 2027
 - [Fi Africa](https://newsouladv.com/fi-africa-egypt.html): 1 يونيو 2027
+- [ProPak MENA](https://newsouladv.com/propak-mena-egypt.html): 1 يونيو 2027
 - [TechnoPrint Egypt](https://newsouladv.com/technoprint-egypt.html): 10 يونيو 2027
 - [The Design Show](https://newsouladv.com/the-design-show-egypt.html): 10 يونيو 2027
 - [Workspace Expo](https://newsouladv.com/workspace-expo-egypt.html): 10 يونيو 2027
@@ -116,6 +119,7 @@ Last updated: 2026-10-11
 - [Metal & Steel Egypt](https://newsouladv.com/metal-steel-egypt.html): 4 سبتمبر 2027
 - [Pharmaconex](https://newsouladv.com/pharmaconex-egypt.html): 6 سبتمبر 2027
 - [معارض Paper ME - Tissue ME - Print2Pack](https://newsouladv.com/paper-me-print2pack-egypt.html): 11 سبتمبر 2027
+- [Egypt Projects](https://newsouladv.com/egypt-projects-exhibition.html): 18 سبتمبر 2027
 - [Cityscape Egypt](https://newsouladv.com/cityscape-egypt.html): 29 سبتمبر 2027
 - [EDEX](https://newsouladv.com/edex.html): 6 ديسمبر 2027
 - [Plastex](https://newsouladv.com/plastex-egypt.html): 9 يناير 2028
@@ -140,7 +144,6 @@ Last updated: 2026-10-11
 - [Aqua Energy Expo](https://newsouladv.com/aqua-energy-expo-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Automorrow](https://newsouladv.com/automorrow-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Autotech Egypt](https://newsouladv.com/autotech-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
-- [CAFEX](https://newsouladv.com/cafex-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [CNR EGTM](https://newsouladv.com/cnr-egtm-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Cairo Fashion & Tex](https://newsouladv.com/cairo-fashion-tex.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Cairo International Optical Fair](https://newsouladv.com/cairo-optical-fair-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
@@ -152,7 +155,6 @@ Last updated: 2026-10-11
 - [EgyMedica](https://newsouladv.com/egymedica-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Egypt Energy](https://newsouladv.com/egypt-energy.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Egypt Mining Forum](https://newsouladv.com/egypt-mining-forum.html): موعد الدورة القادمة لسه ما اتعلنش
-- [Egypt Projects](https://newsouladv.com/egypt-projects-exhibition.html): موعد الدورة القادمة لسه ما اتعلنش
 - [Egypt Stitch & Tex](https://newsouladv.com/egypt-stitch-tex.html): موعد الدورة القادمة لسه ما اتعلنش
 - [ElectroTech Expo](https://newsouladv.com/electrotech-expo-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
 - [FDC Summit 2026](https://newsouladv.com/fdc-summit-egypt.html): موعد الدورة القادمة لسه ما اتعلنش
